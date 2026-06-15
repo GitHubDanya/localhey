@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "iUPrscJK1lc=",
+  "success": true,
+  "projectFilePath": "/home/danya/projects/console/localhey/localhey.csproj",
+  "expectedPackageFiles": [
+    "/home/danya/.nuget/packages/anglesharp/1.5.1/anglesharp.1.5.1.nupkg.sha512",
+    "/home/danya/.nuget/packages/anglesharp.io/1.0.0/anglesharp.io.1.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
